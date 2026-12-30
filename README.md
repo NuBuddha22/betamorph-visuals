@@ -61,6 +61,22 @@ A full song takes a few minutes to render. Progress is printed while it works.
 python make_video.py --audio "C:\BetamorphLocal\assets\audio\leave2.mp3" --art "C:\BetamorphLocal\assets\art\Betamorph Logo Related" --out "C:\BetamorphLocal\leave2_calm.mp4" --beats-per-image 8 --pulse 0.04 --drift 0.05
 ```
 
+## Chopping videos into clips
+
+`slice_video.py` cuts a video into separate MP4 clips.
+
+Split a video into equal parts:
+
+```powershell
+python slice_video.py --input "C:\path\to\video.mp4" --out-folder "C:\BetamorphLocal\clips" --parts 6
+```
+
+Cut one custom clip (starts at 10s, lasts 5s):
+
+```powershell
+python slice_video.py --input "C:\path\to\video.mp4" --out-folder "C:\BetamorphLocal\clips" --start 10 --duration 5
+```
+
 ## Notes
 
 - Images are sorted by file name, so `01_...png` appears first, then `02_...png`, and so on.
